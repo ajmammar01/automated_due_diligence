@@ -19,4 +19,4 @@ class Research(BaseModel):
 class ResearchNote(BaseModel):
     """Grounded information from a specific web search."""
     answer: str = Field(..., description="The synthesized answer from search results.")
-    sources: list[HttpUrl] = Field(..., description="Verified URLs used for this answer.")
+    sources: list[str] = Field(..., description="Verified URLs used for this answer.")

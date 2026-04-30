@@ -1,4 +1,14 @@
+# AI Research Reports
+reports/*
+!reports/.gitkeep
+
+# API Keys and Environment Variables
 .env
-__pycache__/
-.pytest_cache/
+
+# Python Virtual Environment
 .venv/
+__pycache__/
+*.py[cod]
+
+# System files
+.DS_Store
